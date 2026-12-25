@@ -1,4 +1,4 @@
-"""Proud cat, obvious crime scene, wordless (revised after viewing a first render).
+"""Proud cat, obvious crime scene, wordless (revised after viewing a first render). Finisher pass: PNG verified 1024x1024.
 
 Deterministic standard-library illustration, 1024x1024 PNG: an
 orange cat sitting tall and serene beside an overturned flowerpot,
@@ -188,4 +188,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main()  # deterministic entrypoint
